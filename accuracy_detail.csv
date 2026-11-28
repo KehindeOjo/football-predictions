@@ -349,3 +349,6 @@ prediction_id,model_version,external_fixture_id,home_team,away_team,match_date,p
 4187,dixon-coles-v1,558523,AC Milan,Frosinone Calcio,2026-11-22,0.4399,0.2052,0.3549,0.6992,0.7096,Home Win,5,1,135,Home Win,True,True,True,True,True,True,True
 4188,dixon-coles-v1,558520,Atalanta BC,FC Internazionale Milano,2026-11-22,0.1909,0.1837,0.6254,0.6101,0.664,Away Win,4,4,135,Draw,False,True,True,True,True,True,True
 4189,dixon-coles-v1,558519,AC Monza,ACF Fiorentina,2026-11-23,0.3505,0.1987,0.4508,0.7363,0.7556,Away Win,3,0,135,Home Win,False,False,True,False,True,True,True
+4190,dixon-coles-v1,558515,Venezia FC,Bologna FC 1909,2026-11-27,0.1541,0.2255,0.6204,0.3951,0.419,Away Win,0,0,135,Draw,False,False,False,True,False,False,True
+4201,dixon-coles-v1,560658,Nottingham Forest FC,Chelsea FC,2026-11-27,0.415,0.2653,0.3197,0.5907,0.5517,Home Win,3,2,39,Home Win,True,True,True,True,True,True,True
+4216,dixon-coles-v1,564765,Levante UD,Real Racing Club de Santander,2026-11-27,0.6221,0.183,0.1949,0.7321,0.7914,Home Win,1,3,140,Away Win,False,True,True,True,True,True,True
