@@ -1,90 +1,126 @@
 [
   {
-    "fixture_id": 560652,
-    "status": "FINISHED",
-    "home_team": "Leeds United FC",
-    "away_team": "Coventry City FC",
-    "home_goals": 3,
-    "away_goals": 0,
-    "league": "English Premier League"
-  },
-  {
-    "fixture_id": 560655,
-    "status": "FINISHED",
-    "home_team": "Manchester United FC",
-    "away_team": "Brentford FC",
-    "home_goals": 0,
-    "away_goals": 4,
-    "league": "English Premier League"
-  },
-  {
-    "fixture_id": 560653,
-    "status": "FINISHED",
-    "home_team": "Ipswich Town FC",
-    "away_team": "Aston Villa FC",
-    "home_goals": 2,
-    "away_goals": 2,
-    "league": "English Premier League"
-  },
-  {
-    "fixture_id": 564760,
-    "status": "FINISHED",
-    "home_team": "Real Betis Balompi\u00e9",
-    "away_team": "Rayo Vallecano de Madrid",
-    "home_goals": 0,
-    "away_goals": 1,
-    "league": "Spanish La Liga"
-  },
-  {
-    "fixture_id": 564767,
-    "status": "FINISHED",
-    "home_team": "M\u00e1laga CF",
-    "away_team": "Athletic Club",
-    "home_goals": 3,
-    "away_goals": 4,
-    "league": "Spanish La Liga"
-  },
-  {
-    "fixture_id": 564759,
-    "status": "FINISHED",
-    "home_team": "Elche CF",
-    "away_team": "Club Atl\u00e9tico de Madrid",
-    "home_goals": 2,
-    "away_goals": 3,
-    "league": "Spanish La Liga"
-  },
-  {
-    "fixture_id": 564762,
-    "status": "IN_PLAY",
-    "home_team": "Real Madrid CF",
-    "away_team": "Deportivo Alav\u00e9s",
-    "home_goals": 0,
-    "away_goals": 1,
-    "league": "Spanish La Liga"
-  },
-  {
-    "fixture_id": 558513,
+    "fixture_id": 560656,
     "status": "TIMED",
-    "home_team": "Frosinone Calcio",
-    "away_team": "Parma Calcio 1913",
+    "home_team": "Everton FC",
+    "away_team": "Liverpool FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  },
+  {
+    "fixture_id": 560657,
+    "status": "TIMED",
+    "home_team": "Fulham FC",
+    "away_team": "AFC Bournemouth",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  },
+  {
+    "fixture_id": 560659,
+    "status": "TIMED",
+    "home_team": "Brighton & Hove Albion FC",
+    "away_team": "Newcastle United FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  },
+  {
+    "fixture_id": 560660,
+    "status": "TIMED",
+    "home_team": "Sunderland AFC",
+    "away_team": "Tottenham Hotspur FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  },
+  {
+    "fixture_id": 560661,
+    "status": "TIMED",
+    "home_team": "Crystal Palace FC",
+    "away_team": "Hull City AFC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  },
+  {
+    "fixture_id": 560654,
+    "status": "TIMED",
+    "home_team": "Arsenal FC",
+    "away_team": "Manchester City FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  },
+  {
+    "fixture_id": 564761,
+    "status": "TIMED",
+    "home_team": "Valencia CF",
+    "away_team": "CA Osasuna",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "Spanish La Liga"
+  },
+  {
+    "fixture_id": 564766,
+    "status": "TIMED",
+    "home_team": "RC Deportivo La Coru\u00f1a",
+    "away_team": "FC Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "Spanish La Liga"
+  },
+  {
+    "fixture_id": 564758,
+    "status": "TIMED",
+    "home_team": "RC Celta de Vigo",
+    "away_team": "Villarreal CF",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "Spanish La Liga"
+  },
+  {
+    "fixture_id": 564764,
+    "status": "TIMED",
+    "home_team": "Real Sociedad de F\u00fatbol",
+    "away_team": "Sevilla FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "Spanish La Liga"
+  },
+  {
+    "fixture_id": 558517,
+    "status": "TIMED",
+    "home_team": "Udinese Calcio",
+    "away_team": "ACF Fiorentina",
     "home_goals": null,
     "away_goals": null,
     "league": "Italian Serie A"
   },
   {
-    "fixture_id": 558514,
+    "fixture_id": 558509,
     "status": "TIMED",
-    "home_team": "Torino FC",
-    "away_team": "SS Lazio",
+    "home_team": "US Sassuolo Calcio",
+    "away_team": "SSC Napoli",
     "home_goals": null,
     "away_goals": null,
     "league": "Italian Serie A"
   },
   {
-    "fixture_id": 558518,
+    "fixture_id": 558512,
     "status": "TIMED",
-    "home_team": "FC Internazionale Milano",
-    "away_team": "Genoa CFC",
+    "home_team": "AS Roma",
+    "away_team": "AC Monza",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "Italian Serie A"
+  },
+  {
+    "fixture_id": 558511,
+    "status": "TIMED",
+    "home_team": "Como 1907",
+    "away_team": "Juventus FC",
     "home_goals": null,
     "away_goals": null,
     "league": "Italian Serie A"
