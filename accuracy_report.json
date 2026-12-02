@@ -1,9 +1,9 @@
 {
   "overall": {
-    "resolved_predictions": 377,
-    "outcome_accuracy": 0.5332,
-    "btts_accuracy": 0.5225,
-    "over_under_2_5_accuracy": 0.5623
+    "resolved_predictions": 380,
+    "outcome_accuracy": 0.5342,
+    "btts_accuracy": 0.5263,
+    "over_under_2_5_accuracy": 0.5632
   },
   "by_league": [
     {
@@ -15,24 +15,24 @@
     },
     {
       "league_id": 135,
-      "resolved_predictions": 125,
-      "outcome_accuracy": 0.6,
-      "btts_accuracy": 0.528,
-      "over_under_2_5_accuracy": 0.52
+      "resolved_predictions": 127,
+      "outcome_accuracy": 0.6063,
+      "btts_accuracy": 0.5354,
+      "over_under_2_5_accuracy": 0.5197
     },
     {
       "league_id": 140,
-      "resolved_predictions": 135,
-      "outcome_accuracy": 0.5407,
-      "btts_accuracy": 0.5259,
-      "over_under_2_5_accuracy": 0.6148
+      "resolved_predictions": 136,
+      "outcome_accuracy": 0.5368,
+      "btts_accuracy": 0.5294,
+      "over_under_2_5_accuracy": 0.6176
     }
   ],
   "by_model_version": [
     {
       "model_version": "dixon-coles-v1",
-      "resolved_predictions": 377,
-      "outcome_accuracy": 0.5332
+      "resolved_predictions": 380,
+      "outcome_accuracy": 0.5342
     }
   ]
 }

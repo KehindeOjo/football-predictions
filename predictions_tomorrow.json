@@ -1,19 +1,19 @@
 [
   {
-    "home_team": "Coventry City FC",
-    "away_team": "Ipswich Town FC",
-    "expected_goals_home": 2.0,
-    "expected_goals_away": 1.95,
-    "prob_home_win": 0.4012,
-    "prob_draw": 0.2184,
-    "prob_away_win": 0.3803,
-    "prob_btts_yes": 0.747,
-    "prob_over_2_5": 0.7549,
-    "prob_under_2_5": 0.2451,
+    "home_team": "Tottenham Hotspur FC",
+    "away_team": "Fulham FC",
+    "expected_goals_home": 1.11,
+    "expected_goals_away": 0.82,
+    "prob_home_win": 0.4133,
+    "prob_draw": 0.328,
+    "prob_away_win": 0.2587,
+    "prob_btts_yes": 0.3844,
+    "prob_over_2_5": 0.3049,
+    "prob_under_2_5": 0.6951,
     "top_pick": "Home Win",
-    "top_pick_confidence": 0.4012,
-    "fixture_id": 560668,
-    "date": "2026-12-01",
+    "top_pick_confidence": 0.4133,
+    "fixture_id": 560662,
+    "date": "2026-12-03",
     "league": "English Premier League"
   }
 ]
