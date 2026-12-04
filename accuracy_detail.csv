@@ -390,3 +390,4 @@ prediction_id,model_version,external_fixture_id,home_team,away_team,match_date,p
 5098,dixon-coles-v1,560667,Brentford FC,Arsenal FC,2026-12-02,0.2987,0.2994,0.4019,0.4722,0.4038,Away Win,1,1,39,Draw,False,True,False,False,False,False,True
 5099,dixon-coles-v1,560670,Newcastle United FC,Manchester United FC,2026-12-02,0.4809,0.2321,0.287,0.6678,0.6649,Home Win,2,1,39,Home Win,True,True,True,True,True,True,True
 5100,dixon-coles-v1,560671,AFC Bournemouth,Brighton & Hove Albion FC,2026-12-02,0.3528,0.279,0.3682,0.5431,0.4887,Away Win,0,0,39,Draw,False,False,True,False,False,False,True
+5101,dixon-coles-v1,560662,Tottenham Hotspur FC,Fulham FC,2026-12-03,0.412,0.3342,0.2538,0.3933,0.3108,Home Win,1,1,39,Draw,False,True,False,False,False,False,True
