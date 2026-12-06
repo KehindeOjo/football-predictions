@@ -386,10 +386,25 @@ prediction_id,model_version,external_fixture_id,home_team,away_team,match_date,p
 4835,dixon-coles-v1,560665,Chelsea FC,Crystal Palace FC,2026-12-02,0.6687,0.1752,0.1561,0.6776,0.7578,Home Win,2,1,39,Home Win,True,True,True,True,True,True,True
 4848,dixon-coles-v1,564857,FC Barcelona,Club Atlético de Madrid,2026-12-02,0.6738,0.1754,0.1508,0.6678,0.7505,Home Win,2,1,140,Home Win,True,True,True,True,True,True,True
 4849,dixon-coles-v1,564770,Deportivo Alavés,RCD Espanyol de Barcelona,2026-12-04,0.4528,0.3036,0.2437,0.4352,0.3717,Home Win,2,2,140,Draw,False,True,False,False,True,False,False
+4850,dixon-coles-v1,564772,Real Racing Club de Santander,RC Deportivo La Coruña,2026-12-05,0.4716,0.2204,0.3081,0.7232,0.7319,Home Win,1,2,140,Away Win,False,True,True,True,True,True,True
 4862,dixon-coles-v1,558502,Bologna FC 1909,AS Roma,2026-12-04,0.1756,0.2059,0.6186,0.5092,0.5443,Away Win,1,0,135,Home Win,False,False,True,False,False,True,False
+4863,dixon-coles-v1,558507,AC Monza,Como 1907,2026-12-05,0.1204,0.1573,0.7223,0.5462,0.6622,Away Win,2,0,135,Home Win,False,False,True,False,False,True,False
+4864,dixon-coles-v1,558501,Frosinone Calcio,FC Internazionale Milano,2026-12-05,0.2423,0.159,0.5987,0.8304,0.8889,Away Win,4,4,135,Draw,False,True,True,True,True,True,True
+4865,dixon-coles-v1,558508,SSC Napoli,US Lecce,2026-12-05,0.6963,0.1935,0.1102,0.3684,0.451,Home Win,0,1,135,Away Win,False,False,False,True,False,False,True
 4880,dixon-coles-v1,560669,Manchester City FC,Leeds United FC,2026-12-02,0.5324,0.2575,0.2101,0.5139,0.495,Home Win,2,0,39,Home Win,True,False,True,False,False,False,True
+4895,dixon-coles-v1,564777,Rayo Vallecano de Madrid,Levante UD,2026-12-05,0.48,0.2744,0.2456,0.5117,0.4704,Home Win,2,1,140,Home Win,True,True,True,True,True,False,False
+4910,dixon-coles-v1,558499,Genoa CFC,Torino FC,2026-12-06,0.4233,0.2575,0.3192,0.482,0.4364,Home Win,2,2,135,Draw,False,True,False,False,True,False,False
 5060,dixon-coles-v1,560666,Aston Villa FC,Everton FC,2026-12-02,0.4904,0.2653,0.2444,0.5307,0.4976,Home Win,2,1,39,Home Win,True,True,True,True,True,False,False
+5074,dixon-coles-v1,564776,Villarreal CF,Real Sociedad de Fútbol,2026-12-05,0.6531,0.1797,0.1671,0.69,0.7618,Home Win,3,1,140,Home Win,True,True,True,True,True,True,True
+5075,dixon-coles-v1,564773,FC Barcelona,RC Celta de Vigo,2026-12-05,0.8179,0.1228,0.0593,0.5051,0.7221,Home Win,4,1,140,Home Win,True,True,True,True,True,True,True
 5098,dixon-coles-v1,560667,Brentford FC,Arsenal FC,2026-12-02,0.2987,0.2994,0.4019,0.4722,0.4038,Away Win,1,1,39,Draw,False,True,False,False,False,False,True
 5099,dixon-coles-v1,560670,Newcastle United FC,Manchester United FC,2026-12-02,0.4809,0.2321,0.287,0.6678,0.6649,Home Win,2,1,39,Home Win,True,True,True,True,True,True,True
 5100,dixon-coles-v1,560671,AFC Bournemouth,Brighton & Hove Albion FC,2026-12-02,0.3528,0.279,0.3682,0.5431,0.4887,Away Win,0,0,39,Draw,False,False,True,False,False,False,True
 5101,dixon-coles-v1,560662,Tottenham Hotspur FC,Fulham FC,2026-12-03,0.412,0.3342,0.2538,0.3933,0.3108,Home Win,1,1,39,Draw,False,True,False,False,False,False,True
+5102,dixon-coles-v1,560676,Chelsea FC,Liverpool FC,2026-12-05,0.3237,0.2451,0.4312,0.6758,0.6609,Away Win,3,0,39,Home Win,False,False,True,False,True,True,True
+5103,dixon-coles-v1,560673,Manchester United FC,Coventry City FC,2026-12-05,0.5992,0.2054,0.1953,0.6798,0.721,Home Win,3,1,39,Home Win,True,True,True,True,True,True,True
+5104,dixon-coles-v1,560674,Leeds United FC,Ipswich Town FC,2026-12-05,0.6527,0.2131,0.1342,0.5318,0.5871,Home Win,2,1,39,Home Win,True,True,True,True,True,True,True
+5105,dixon-coles-v1,560678,AFC Bournemouth,Hull City AFC,2026-12-05,0.4533,0.2977,0.249,0.4836,0.4244,Home Win,0,2,39,Away Win,False,False,False,True,False,False,True
+5150,dixon-coles-v1,560679,Aston Villa FC,Crystal Palace FC,2026-12-05,0.6642,0.1932,0.1426,0.6135,0.6853,Home Win,3,3,39,Draw,False,True,True,True,True,True,True
+5232,dixon-coles-v1,560680,Nottingham Forest FC,Brighton & Hove Albion FC,2026-12-05,0.2502,0.3084,0.4414,0.4579,0.3907,Away Win,0,0,39,Draw,False,False,False,True,False,False,True
+5233,dixon-coles-v1,560677,Brentford FC,Manchester City FC,2026-12-05,0.3945,0.2683,0.3372,0.609,0.5694,Home Win,1,1,39,Draw,False,True,True,True,False,True,False
