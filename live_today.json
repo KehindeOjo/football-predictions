@@ -1,99 +1,27 @@
 [
   {
-    "fixture_id": 560675,
+    "fixture_id": 564769,
     "status": "TIMED",
-    "home_team": "Newcastle United FC",
-    "away_team": "Sunderland AFC",
-    "home_goals": null,
-    "away_goals": null,
-    "league": "English Premier League"
-  },
-  {
-    "fixture_id": 560681,
-    "status": "TIMED",
-    "home_team": "Everton FC",
-    "away_team": "Fulham FC",
-    "home_goals": null,
-    "away_goals": null,
-    "league": "English Premier League"
-  },
-  {
-    "fixture_id": 560672,
-    "status": "TIMED",
-    "home_team": "Tottenham Hotspur FC",
-    "away_team": "Arsenal FC",
-    "home_goals": null,
-    "away_goals": null,
-    "league": "English Premier League"
-  },
-  {
-    "fixture_id": 564768,
-    "status": "TIMED",
-    "home_team": "CA Osasuna",
-    "away_team": "Elche CF",
+    "home_team": "Sevilla FC",
+    "away_team": "M\u00e1laga CF",
     "home_goals": null,
     "away_goals": null,
     "league": "Spanish La Liga"
   },
   {
-    "fixture_id": 564775,
+    "fixture_id": 558506,
     "status": "TIMED",
-    "home_team": "Athletic Club",
-    "away_team": "Real Madrid CF",
-    "home_goals": null,
-    "away_goals": null,
-    "league": "Spanish La Liga"
-  },
-  {
-    "fixture_id": 564774,
-    "status": "TIMED",
-    "home_team": "Getafe CF",
-    "away_team": "Valencia CF",
-    "home_goals": null,
-    "away_goals": null,
-    "league": "Spanish La Liga"
-  },
-  {
-    "fixture_id": 564771,
-    "status": "TIMED",
-    "home_team": "Club Atl\u00e9tico de Madrid",
-    "away_team": "Real Betis Balompi\u00e9",
-    "home_goals": null,
-    "away_goals": null,
-    "league": "Spanish La Liga"
-  },
-  {
-    "fixture_id": 558499,
-    "status": "TIMED",
-    "home_team": "Genoa CFC",
-    "away_team": "Torino FC",
+    "home_team": "Venezia FC",
+    "away_team": "US Sassuolo Calcio",
     "home_goals": null,
     "away_goals": null,
     "league": "Italian Serie A"
   },
   {
-    "fixture_id": 558504,
+    "fixture_id": 558503,
     "status": "TIMED",
-    "home_team": "SS Lazio",
-    "away_team": "Atalanta BC",
-    "home_goals": null,
-    "away_goals": null,
-    "league": "Italian Serie A"
-  },
-  {
-    "fixture_id": 558500,
-    "status": "TIMED",
-    "home_team": "Juventus FC",
-    "away_team": "Udinese Calcio",
-    "home_goals": null,
-    "away_goals": null,
-    "league": "Italian Serie A"
-  },
-  {
-    "fixture_id": 558505,
-    "status": "TIMED",
-    "home_team": "AC Milan",
-    "away_team": "Parma Calcio 1913",
+    "home_team": "ACF Fiorentina",
+    "away_team": "Cagliari Calcio",
     "home_goals": null,
     "away_goals": null,
     "league": "Italian Serie A"
