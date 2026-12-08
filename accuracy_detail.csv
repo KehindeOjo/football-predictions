@@ -412,7 +412,10 @@ prediction_id,model_version,external_fixture_id,home_team,away_team,match_date,p
 5119,dixon-coles-v1,564774,Getafe CF,Valencia CF,2026-12-06,0.3066,0.3876,0.3058,0.2847,0.1883,Draw,0,3,140,Away Win,False,False,False,True,True,False,False
 5120,dixon-coles-v1,564771,Club Atlético de Madrid,Real Betis Balompié,2026-12-06,0.5603,0.2468,0.1929,0.525,0.5216,Home Win,5,6,140,Away Win,False,True,True,True,True,True,True
 5132,dixon-coles-v1,558505,AC Milan,Parma Calcio 1913,2026-12-06,0.7165,0.1815,0.1021,0.3588,0.4604,Home Win,1,0,135,Home Win,True,False,False,True,False,False,True
+5133,dixon-coles-v1,558506,Venezia FC,US Sassuolo Calcio,2026-12-07,0.2454,0.2551,0.4995,0.4195,0.3856,Away Win,2,1,135,Home Win,False,True,False,False,True,False,False
+5134,dixon-coles-v1,558503,ACF Fiorentina,Cagliari Calcio,2026-12-07,0.4233,0.2641,0.3126,0.4368,0.3858,Home Win,3,1,135,Home Win,True,True,False,False,True,False,False
 5150,dixon-coles-v1,560679,Aston Villa FC,Crystal Palace FC,2026-12-05,0.6642,0.1932,0.1426,0.6135,0.6853,Home Win,3,3,39,Draw,False,True,True,True,True,True,True
+5163,dixon-coles-v1,564769,Sevilla FC,Málaga CF,2026-12-07,0.6928,0.1919,0.1153,0.5113,0.5982,Home Win,6,1,140,Home Win,True,True,True,True,True,True,True
 5232,dixon-coles-v1,560680,Nottingham Forest FC,Brighton & Hove Albion FC,2026-12-05,0.2502,0.3084,0.4414,0.4579,0.3907,Away Win,0,0,39,Draw,False,False,False,True,False,False,True
 5233,dixon-coles-v1,560677,Brentford FC,Manchester City FC,2026-12-05,0.3945,0.2683,0.3372,0.609,0.5694,Home Win,1,1,39,Draw,False,True,True,True,False,True,False
 5234,dixon-coles-v1,560675,Newcastle United FC,Sunderland AFC,2026-12-06,0.5253,0.2778,0.1969,0.4786,0.4471,Home Win,0,1,39,Away Win,False,False,False,True,False,False,True
