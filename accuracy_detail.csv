@@ -107,6 +107,7 @@ prediction_id,model_version,external_fixture_id,home_team,away_team,match_date,p
 1143,dixon-coles-v1,558600,SS Lazio,AC Milan,2026-09-12,0.3109,0.3019,0.3872,0.3643,0.2942,Away Win,2,2,135,Draw,False,True,False,False,True,False,False
 1144,dixon-coles-v1,558607,Atalanta BC,Cagliari Calcio,2026-09-12,0.5257,0.2637,0.2106,0.3857,0.3561,Home Win,1,2,135,Away Win,False,True,False,False,True,False,False
 1145,dixon-coles-v1,558605,US Lecce,AC Monza,2026-09-13,0.3459,0.2369,0.4172,0.5755,0.5496,Away Win,3,2,135,Home Win,False,True,True,True,True,True,True
+1172,dixon-coles-v1,564698,Rayo Vallecano de Madrid,Athletic Club,2026-10-11,0.4037,0.2967,0.2996,0.4865,0.4203,Home Win,0,5,140,Away Win,False,False,False,True,True,False,False
 1173,dixon-coles-v1,564699,Deportivo Alavés,Club Atlético de Madrid,2026-10-11,0.3267,0.2678,0.4056,0.5665,0.5224,Away Win,1,2,140,Away Win,True,True,True,True,True,True,True
 1174,dixon-coles-v1,564700,FC Barcelona,Getafe CF,2026-10-11,0.7941,0.1563,0.0496,0.3126,0.5071,Home Win,3,0,140,Home Win,True,False,False,True,True,True,True
 1175,dixon-coles-v1,564701,Real Betis Balompié,CA Osasuna,2026-10-11,0.6552,0.2134,0.1314,0.4713,0.5242,Home Win,5,2,140,Home Win,True,True,False,False,True,True,True

@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "home_team": "Elche CF",
+    "away_team": "Sevilla FC",
+    "expected_goals_home": 1.48,
+    "expected_goals_away": 1.54,
+    "prob_home_win": 0.3585,
+    "prob_draw": 0.2582,
+    "prob_away_win": 0.3833,
+    "prob_btts_yes": 0.6141,
+    "prob_over_2_5": 0.5803,
+    "prob_under_2_5": 0.4197,
+    "top_pick": "Away Win",
+    "top_pick_confidence": 0.3833,
+    "fixture_id": 564783,
+    "date": "2026-12-11",
+    "league": "Spanish La Liga"
+  },
+  {
+    "home_team": "Udinese Calcio",
+    "away_team": "Frosinone Calcio",
+    "expected_goals_home": 1.64,
+    "expected_goals_away": 2.62,
+    "prob_home_win": 0.2366,
+    "prob_draw": 0.1712,
+    "prob_away_win": 0.5921,
+    "prob_btts_yes": 0.7418,
+    "prob_over_2_5": 0.7969,
+    "prob_under_2_5": 0.2031,
+    "top_pick": "Away Win",
+    "top_pick_confidence": 0.5921,
+    "fixture_id": 558491,
+    "date": "2026-12-11",
+    "league": "Italian Serie A"
+  }
+]
