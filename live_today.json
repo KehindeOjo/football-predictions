@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "fixture_id": 564783,
+    "status": "TIMED",
+    "home_team": "Elche CF",
+    "away_team": "Sevilla FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "Spanish La Liga"
+  },
+  {
+    "fixture_id": 558491,
+    "status": "TIMED",
+    "home_team": "Udinese Calcio",
+    "away_team": "Frosinone Calcio",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "Italian Serie A"
+  }
+]
