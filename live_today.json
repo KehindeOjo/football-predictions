@@ -1,18 +1,99 @@
 [
   {
-    "fixture_id": 564783,
+    "fixture_id": 560686,
     "status": "TIMED",
-    "home_team": "Elche CF",
-    "away_team": "Sevilla FC",
+    "home_team": "Ipswich Town FC",
+    "away_team": "Newcastle United FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  },
+  {
+    "fixture_id": 560690,
+    "status": "TIMED",
+    "home_team": "Liverpool FC",
+    "away_team": "Leeds United FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  },
+  {
+    "fixture_id": 560691,
+    "status": "TIMED",
+    "home_team": "Fulham FC",
+    "away_team": "Brentford FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  },
+  {
+    "fixture_id": 560689,
+    "status": "TIMED",
+    "home_team": "Manchester City FC",
+    "away_team": "Chelsea FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  },
+  {
+    "fixture_id": 564782,
+    "status": "TIMED",
+    "home_team": "Levante UD",
+    "away_team": "Deportivo Alav\u00e9s",
     "home_goals": null,
     "away_goals": null,
     "league": "Spanish La Liga"
   },
   {
-    "fixture_id": 558491,
+    "fixture_id": 564784,
     "status": "TIMED",
-    "home_team": "Udinese Calcio",
-    "away_team": "Frosinone Calcio",
+    "home_team": "Villarreal CF",
+    "away_team": "Rayo Vallecano de Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "Spanish La Liga"
+  },
+  {
+    "fixture_id": 564779,
+    "status": "TIMED",
+    "home_team": "M\u00e1laga CF",
+    "away_team": "FC Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "Spanish La Liga"
+  },
+  {
+    "fixture_id": 564785,
+    "status": "TIMED",
+    "home_team": "Real Betis Balompi\u00e9",
+    "away_team": "Real Racing Club de Santander",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "Spanish La Liga"
+  },
+  {
+    "fixture_id": 558494,
+    "status": "TIMED",
+    "home_team": "Cagliari Calcio",
+    "away_team": "Venezia FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "Italian Serie A"
+  },
+  {
+    "fixture_id": 558492,
+    "status": "TIMED",
+    "home_team": "US Lecce",
+    "away_team": "US Sassuolo Calcio",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "Italian Serie A"
+  },
+  {
+    "fixture_id": 558490,
+    "status": "TIMED",
+    "home_team": "Como 1907",
+    "away_team": "Bologna FC 1909",
     "home_goals": null,
     "away_goals": null,
     "league": "Italian Serie A"
