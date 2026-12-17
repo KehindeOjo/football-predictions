@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "home_team": "Frosinone Calcio",
+    "away_team": "SS Lazio",
+    "expected_goals_home": 2.0,
+    "expected_goals_away": 2.16,
+    "prob_home_win": 0.3748,
+    "prob_draw": 0.1903,
+    "prob_away_win": 0.4349,
+    "prob_btts_yes": 0.7593,
+    "prob_over_2_5": 0.7847,
+    "prob_under_2_5": 0.2153,
+    "top_pick": "Away Win",
+    "top_pick_confidence": 0.4349,
+    "fixture_id": 558482,
+    "date": "2026-12-18",
+    "league": "Italian Serie A"
+  },
+  {
+    "home_team": "US Lecce",
+    "away_team": "FC Internazionale Milano",
+    "expected_goals_home": 0.91,
+    "expected_goals_away": 2.74,
+    "prob_home_win": 0.1051,
+    "prob_draw": 0.1336,
+    "prob_away_win": 0.7613,
+    "prob_btts_yes": 0.5542,
+    "prob_over_2_5": 0.7055,
+    "prob_under_2_5": 0.2945,
+    "top_pick": "Away Win",
+    "top_pick_confidence": 0.7613,
+    "fixture_id": 558486,
+    "date": "2026-12-18",
+    "league": "Italian Serie A"
+  }
+]
