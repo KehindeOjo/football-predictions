@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "fixture_id": 558482,
+    "status": "TIMED",
+    "home_team": "Frosinone Calcio",
+    "away_team": "SS Lazio",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "Italian Serie A"
+  },
+  {
+    "fixture_id": 558486,
+    "status": "TIMED",
+    "home_team": "US Lecce",
+    "away_team": "FC Internazionale Milano",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "Italian Serie A"
+  }
+]
