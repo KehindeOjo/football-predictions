@@ -478,5 +478,7 @@ prediction_id,model_version,external_fixture_id,home_team,away_team,match_date,p
 5660,dixon-coles-v1,564796,RC Deportivo La Coruña,Real Madrid CF,2026-12-20,0.1104,0.2114,0.6782,0.4693,0.5397,Away Win,0,3,140,Away Win,True,False,False,True,True,True,True
 5674,dixon-coles-v1,558487,Torino FC,Cagliari Calcio,2026-12-20,0.4889,0.2487,0.2624,0.4473,0.4145,Home Win,1,0,135,Home Win,True,False,False,True,False,False,True
 5675,dixon-coles-v1,558488,Venezia FC,AC Monza,2026-12-20,0.204,0.2125,0.5836,0.4917,0.5065,Away Win,1,2,135,Away Win,True,True,False,False,True,True,True
+5686,dixon-coles-v1,560701,Chelsea FC,Aston Villa FC,2026-12-21,0.4436,0.2257,0.3306,0.7474,0.7534,Home Win,0,2,39,Away Win,False,False,True,False,False,True,False
+5701,dixon-coles-v1,564788,Athletic Club,Real Betis Balompié,2026-12-21,0.3988,0.2707,0.3306,0.5945,0.552,Home Win,2,1,140,Home Win,True,True,True,True,True,True,True
 5720,dixon-coles-v1,558485,Genoa CFC,Udinese Calcio,2026-12-20,0.4431,0.248,0.3088,0.4791,0.4401,Home Win,0,2,135,Away Win,False,False,False,True,False,False,True
 5760,dixon-coles-v1,558483,Atalanta BC,SSC Napoli,2026-12-20,0.3633,0.2464,0.3904,0.5003,0.4598,Away Win,2,2,135,Draw,False,True,True,True,True,False,False
