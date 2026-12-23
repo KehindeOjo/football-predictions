@@ -476,23 +476,6 @@
     "league": "Spanish La Liga"
   },
   {
-    "home_team": "Valencia CF",
-    "away_team": "M\u00e1laga CF",
-    "expected_goals_home": 2.19,
-    "expected_goals_away": 0.8,
-    "prob_home_win": 0.6818,
-    "prob_draw": 0.2033,
-    "prob_away_win": 0.1148,
-    "prob_btts_yes": 0.4987,
-    "prob_over_2_5": 0.5747,
-    "prob_under_2_5": 0.4253,
-    "top_pick": "Home Win",
-    "top_pick_confidence": 0.6818,
-    "fixture_id": 564817,
-    "date": "2027-01-09",
-    "league": "Spanish La Liga"
-  },
-  {
     "home_team": "Real Madrid CF",
     "away_team": "Levante UD",
     "expected_goals_home": 3.11,
@@ -507,6 +490,23 @@
     "top_pick_confidence": 0.8489,
     "fixture_id": 564810,
     "date": "2027-01-09",
+    "league": "Spanish La Liga"
+  },
+  {
+    "home_team": "Deportivo Alav\u00e9s",
+    "away_team": "Real Sociedad de F\u00fatbol",
+    "expected_goals_home": 2.08,
+    "expected_goals_away": 1.48,
+    "prob_home_win": 0.5044,
+    "prob_draw": 0.2293,
+    "prob_away_win": 0.2663,
+    "prob_btts_yes": 0.685,
+    "prob_over_2_5": 0.69,
+    "prob_under_2_5": 0.31,
+    "top_pick": "Home Win",
+    "top_pick_confidence": 0.5044,
+    "fixture_id": 564814,
+    "date": "2027-01-10",
     "league": "Spanish La Liga"
   },
   {
