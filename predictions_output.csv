@@ -1,5 +1,5 @@
 home_team,away_team,expected_goals_home,expected_goals_away,prob_home_win,prob_draw,prob_away_win,prob_btts_yes,prob_over_2_5,prob_under_2_5,top_pick,top_pick_confidence,fixture_id,date,league
-Aston Villa FC,Leeds United FC,1.4,1.2,0.3978,0.2945,0.3078,0.543,0.4819,0.5181,Home Win,0.3978,560702,2026-12-26,English Premier League
+Aston Villa FC,Leeds United FC,1.4,1.2,0.3978,0.2945,0.3077,0.543,0.4819,0.5181,Home Win,0.3978,560702,2026-12-26,English Premier League
 Everton FC,Sunderland AFC,1.31,0.92,0.4385,0.3155,0.246,0.4554,0.3846,0.6154,Home Win,0.4385,560705,2026-12-26,English Premier League
 Fulham FC,Brighton & Hove Albion FC,0.72,1.4,0.1774,0.3064,0.5162,0.4028,0.356,0.644,Away Win,0.5162,560708,2026-12-26,English Premier League
 Tottenham Hotspur FC,AFC Bournemouth,1.19,1.19,0.345,0.312,0.343,0.5003,0.4242,0.5758,Home Win,0.345,560709,2026-12-26,English Premier League
@@ -17,16 +17,16 @@ Coventry City FC,Brentford FC,1.02,2.39,0.1345,0.1991,0.6664,0.5912,0.662,0.338,
 Rayo Vallecano de Madrid,Club Atlético de Madrid,1.08,1.85,0.2088,0.2478,0.5434,0.5684,0.5624,0.4376,Away Win,0.5434,564807,2027-01-02,Spanish La Liga
 Levante UD,Valencia CF,1.36,1.23,0.3849,0.289,0.3262,0.5389,0.4793,0.5207,Home Win,0.3849,564800,2027-01-02,Spanish La Liga
 Real Sociedad de Fútbol,CA Osasuna,2.11,1.23,0.5667,0.2257,0.2076,0.6312,0.6488,0.3512,Home Win,0.5667,564799,2027-01-02,Spanish La Liga
-RCD Espanyol de Barcelona,FC Barcelona,0.83,2.4,0.1041,0.184,0.712,0.5217,0.6258,0.3742,Away Win,0.712,564805,2027-01-02,Spanish La Liga
-Villarreal CF,Sevilla FC,1.98,1.18,0.5482,0.2369,0.2149,0.6082,0.6126,0.3874,Home Win,0.5482,564806,2027-01-03,Spanish La Liga
-Real Madrid CF,Getafe CF,2.17,0.32,0.8004,0.1629,0.0367,0.2461,0.4515,0.5485,Home Win,0.8004,564798,2027-01-03,Spanish La Liga
+RCD Espanyol de Barcelona,FC Barcelona,0.83,2.4,0.104,0.184,0.712,0.5217,0.6258,0.3742,Away Win,0.712,564805,2027-01-02,Spanish La Liga
+Villarreal CF,Sevilla FC,1.98,1.18,0.5482,0.2368,0.2149,0.6082,0.6126,0.3874,Home Win,0.5482,564806,2027-01-03,Spanish La Liga
+Real Madrid CF,Getafe CF,2.17,0.32,0.8004,0.1629,0.0367,0.2461,0.4516,0.5484,Home Win,0.8004,564798,2027-01-03,Spanish La Liga
 Real Racing Club de Santander,Athletic Club,1.46,2.11,0.2563,0.227,0.5167,0.6831,0.6915,0.3085,Away Win,0.5167,564801,2027-01-03,Spanish La Liga
 Málaga CF,Elche CF,1.11,1.78,0.2244,0.255,0.5206,0.5676,0.5513,0.4487,Away Win,0.5206,564802,2027-01-03,Spanish La Liga
 RC Celta de Vigo,RC Deportivo La Coruña,1.33,0.85,0.4639,0.3079,0.2282,0.4345,0.3717,0.6283,Home Win,0.4639,564804,2027-01-03,Spanish La Liga
 Real Betis Balompié,Deportivo Alavés,1.86,1.25,0.5044,0.2477,0.2478,0.6135,0.6011,0.3989,Home Win,0.5044,564803,2027-01-04,Spanish La Liga
-Elche CF,Getafe CF,1.08,0.6,0.4558,0.3528,0.1913,0.3099,0.237,0.763,Home Win,0.4558,564809,2027-01-08,Spanish La Liga
-Club Atlético de Madrid,Real Racing Club de Santander,3.58,1.08,0.8225,0.1094,0.0681,0.6454,0.842,0.158,Home Win,0.8225,564813,2027-01-09,Spanish La Liga
-RC Deportivo La Coruña,Rayo Vallecano de Madrid,1.27,1.12,0.3855,0.3023,0.3122,0.4978,0.4279,0.5721,Home Win,0.3855,564812,2027-01-09,Spanish La Liga
+Elche CF,Getafe CF,1.08,0.6,0.4558,0.3528,0.1914,0.31,0.237,0.763,Home Win,0.4558,564809,2027-01-08,Spanish La Liga
+Club Atlético de Madrid,Real Racing Club de Santander,3.58,1.08,0.8226,0.1094,0.068,0.6454,0.842,0.158,Home Win,0.8226,564813,2027-01-09,Spanish La Liga
+RC Deportivo La Coruña,Rayo Vallecano de Madrid,1.27,1.12,0.3855,0.3023,0.3122,0.4977,0.4279,0.5721,Home Win,0.3855,564812,2027-01-09,Spanish La Liga
 Real Madrid CF,Levante UD,3.11,0.64,0.8489,0.109,0.0421,0.4561,0.7223,0.2777,Home Win,0.8489,564810,2027-01-09,Spanish La Liga
 Deportivo Alavés,Real Sociedad de Fútbol,2.08,1.48,0.5044,0.2293,0.2663,0.685,0.69,0.31,Home Win,0.5044,564814,2027-01-10,Spanish La Liga
 Cagliari Calcio,Genoa CFC,0.93,0.89,0.3597,0.3038,0.3365,0.3468,0.276,0.724,Home Win,0.3597,558473,2027-01-02,Italian Serie A
