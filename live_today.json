@@ -1,1 +1,65 @@
-[]
+[
+  {
+    "fixture_id": 560702,
+    "status": "TIMED",
+    "home_team": "Aston Villa FC",
+    "away_team": "Leeds United FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  },
+  {
+    "fixture_id": 560705,
+    "status": "TIMED",
+    "home_team": "Everton FC",
+    "away_team": "Sunderland AFC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  },
+  {
+    "fixture_id": 560708,
+    "status": "TIMED",
+    "home_team": "Fulham FC",
+    "away_team": "Brighton & Hove Albion FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  },
+  {
+    "fixture_id": 560709,
+    "status": "TIMED",
+    "home_team": "Tottenham Hotspur FC",
+    "away_team": "AFC Bournemouth",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  },
+  {
+    "fixture_id": 560711,
+    "status": "TIMED",
+    "home_team": "Ipswich Town FC",
+    "away_team": "Brentford FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  },
+  {
+    "fixture_id": 560710,
+    "status": "TIMED",
+    "home_team": "Hull City AFC",
+    "away_team": "Liverpool FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  },
+  {
+    "fixture_id": 560707,
+    "status": "TIMED",
+    "home_team": "Newcastle United FC",
+    "away_team": "Manchester City FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  }
+]
