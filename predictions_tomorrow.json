@@ -1,1 +1,53 @@
-[]
+[
+  {
+    "home_team": "Hull City AFC",
+    "away_team": "Leeds United FC",
+    "expected_goals_home": 1.13,
+    "expected_goals_away": 0.82,
+    "prob_home_win": 0.4081,
+    "prob_draw": 0.3458,
+    "prob_away_win": 0.246,
+    "prob_btts_yes": 0.3966,
+    "prob_over_2_5": 0.3086,
+    "prob_under_2_5": 0.6914,
+    "top_pick": "Home Win",
+    "top_pick_confidence": 0.4081,
+    "fixture_id": 560716,
+    "date": "2026-12-29",
+    "league": "English Premier League"
+  },
+  {
+    "home_team": "Tottenham Hotspur FC",
+    "away_team": "Brighton & Hove Albion FC",
+    "expected_goals_home": 0.76,
+    "expected_goals_away": 1.35,
+    "prob_home_win": 0.194,
+    "prob_draw": 0.3165,
+    "prob_away_win": 0.4895,
+    "prob_btts_yes": 0.4135,
+    "prob_over_2_5": 0.3544,
+    "prob_under_2_5": 0.6456,
+    "top_pick": "Away Win",
+    "top_pick_confidence": 0.4895,
+    "fixture_id": 560719,
+    "date": "2026-12-29",
+    "league": "English Premier League"
+  },
+  {
+    "home_team": "Everton FC",
+    "away_team": "Manchester City FC",
+    "expected_goals_home": 1.02,
+    "expected_goals_away": 1.85,
+    "prob_home_win": 0.1904,
+    "prob_draw": 0.2565,
+    "prob_away_win": 0.553,
+    "prob_btts_yes": 0.5534,
+    "prob_over_2_5": 0.5463,
+    "prob_under_2_5": 0.4537,
+    "top_pick": "Away Win",
+    "top_pick_confidence": 0.553,
+    "fixture_id": 560720,
+    "date": "2026-12-29",
+    "league": "English Premier League"
+  }
+]
