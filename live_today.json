@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "fixture_id": 560716,
+    "status": "TIMED",
+    "home_team": "Hull City AFC",
+    "away_team": "Leeds United FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  },
+  {
+    "fixture_id": 560719,
+    "status": "TIMED",
+    "home_team": "Tottenham Hotspur FC",
+    "away_team": "Brighton & Hove Albion FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  },
+  {
+    "fixture_id": 560720,
+    "status": "TIMED",
+    "home_team": "Everton FC",
+    "away_team": "Manchester City FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  }
+]
