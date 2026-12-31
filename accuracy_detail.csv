@@ -495,3 +495,10 @@ prediction_id,model_version,external_fixture_id,home_team,away_team,match_date,p
 6047,dixon-coles-v1,560716,Hull City AFC,Leeds United FC,2026-12-29,0.4081,0.3458,0.246,0.3966,0.3086,Home Win,0,5,39,Away Win,False,False,False,True,True,False,False
 6048,dixon-coles-v1,560719,Tottenham Hotspur FC,Brighton & Hove Albion FC,2026-12-29,0.194,0.3165,0.4895,0.4135,0.3544,Away Win,1,1,39,Draw,False,True,False,False,False,False,True
 6049,dixon-coles-v1,560720,Everton FC,Manchester City FC,2026-12-29,0.1904,0.2565,0.553,0.5534,0.5463,Away Win,0,0,39,Draw,False,False,True,False,False,True,False
+6050,dixon-coles-v1,560712,Fulham FC,Arsenal FC,2026-12-30,0.1203,0.2719,0.6078,0.3984,0.405,Away Win,1,2,39,Away Win,True,True,False,False,True,False,False
+6095,dixon-coles-v1,560713,Coventry City FC,Brentford FC,2026-12-30,0.1263,0.2081,0.6656,0.5718,0.6392,Away Win,1,3,39,Away Win,True,True,True,True,True,True,True
+6314,dixon-coles-v1,560715,Newcastle United FC,Nottingham Forest FC,2026-12-30,0.4571,0.298,0.2449,0.5291,0.474,Home Win,2,2,39,Draw,False,True,True,True,True,False,False
+6315,dixon-coles-v1,560717,Manchester United FC,Sunderland AFC,2026-12-30,0.4684,0.2793,0.2523,0.583,0.5443,Home Win,2,0,39,Home Win,True,False,True,False,False,True,False
+6316,dixon-coles-v1,560721,Crystal Palace FC,AFC Bournemouth,2026-12-30,0.2918,0.2688,0.4394,0.6361,0.6043,Away Win,0,2,39,Away Win,True,False,True,False,False,True,False
+6317,dixon-coles-v1,560714,Aston Villa FC,Liverpool FC,2026-12-30,0.4174,0.2769,0.3057,0.6204,0.5796,Home Win,2,5,39,Away Win,False,True,True,True,True,True,True
+6318,dixon-coles-v1,560718,Ipswich Town FC,Chelsea FC,2026-12-30,0.1968,0.2206,0.5826,0.6756,0.705,Away Win,0,4,39,Away Win,True,False,True,False,True,True,True

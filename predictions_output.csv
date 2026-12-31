@@ -1,19 +1,19 @@
 home_team,away_team,expected_goals_home,expected_goals_away,prob_home_win,prob_draw,prob_away_win,prob_btts_yes,prob_over_2_5,prob_under_2_5,top_pick,top_pick_confidence,fixture_id,date,league
-Fulham FC,Arsenal FC,0.63,1.67,0.1203,0.2719,0.6078,0.3984,0.405,0.595,Away Win,0.6078,560712,2026-12-30,English Premier League
-Coventry City FC,Brentford FC,0.96,2.33,0.1263,0.2081,0.6656,0.5718,0.6392,0.3608,Away Win,0.6656,560713,2026-12-30,English Premier League
-Newcastle United FC,Nottingham Forest FC,1.51,1.06,0.4571,0.298,0.2449,0.5291,0.474,0.526,Home Win,0.4571,560715,2026-12-30,English Premier League
-Manchester United FC,Sunderland AFC,1.67,1.19,0.4684,0.2793,0.2523,0.583,0.5443,0.4557,Home Win,0.4684,560717,2026-12-30,English Premier League
-Crystal Palace FC,AFC Bournemouth,1.39,1.73,0.2918,0.2688,0.4394,0.6361,0.6043,0.3957,Away Win,0.4394,560721,2026-12-30,English Premier League
-Aston Villa FC,Liverpool FC,1.63,1.38,0.4174,0.2769,0.3057,0.6204,0.5796,0.4204,Home Win,0.4174,560714,2026-12-30,English Premier League
-Ipswich Town FC,Chelsea FC,1.33,2.32,0.1968,0.2206,0.5826,0.6756,0.705,0.295,Away Win,0.5826,560718,2026-12-30,English Premier League
-Leeds United FC,Everton FC,1.58,0.73,0.5595,0.2885,0.152,0.4305,0.4076,0.5924,Home Win,0.5595,560724,2027-01-01,English Premier League
-Brighton & Hove Albion FC,Manchester United FC,2.28,0.9,0.6686,0.2109,0.1205,0.5484,0.6161,0.3839,Home Win,0.6686,560730,2027-01-02,English Premier League
-Brentford FC,Crystal Palace FC,2.46,0.99,0.6809,0.1974,0.1216,0.5888,0.6695,0.3305,Home Win,0.6809,560723,2027-01-02,English Premier League
-Arsenal FC,Ipswich Town FC,2.87,0.54,0.838,0.1253,0.0366,0.4013,0.6603,0.3397,Home Win,0.838,560725,2027-01-02,English Premier League
-Sunderland AFC,Hull City AFC,1.06,1.13,0.3149,0.3359,0.3491,0.4652,0.3753,0.6247,Away Win,0.3491,560726,2027-01-02,English Premier League
-Liverpool FC,Coventry City FC,2.69,0.81,0.7602,0.1633,0.0765,0.528,0.6792,0.3208,Home Win,0.7602,560727,2027-01-02,English Premier League
-Nottingham Forest FC,Fulham FC,1.35,0.86,0.4615,0.3216,0.2169,0.4469,0.3785,0.6215,Home Win,0.4615,560729,2027-01-02,English Premier League
-AFC Bournemouth,Aston Villa FC,1.48,1.54,0.348,0.2783,0.3737,0.6265,0.5831,0.4169,Away Win,0.3737,560722,2027-01-02,English Premier League
+Leeds United FC,Everton FC,1.56,0.73,0.5516,0.2918,0.1566,0.4283,0.4008,0.5992,Home Win,0.5516,560724,2027-01-01,English Premier League
+Brighton & Hove Albion FC,Manchester United FC,2.17,0.91,0.6454,0.2225,0.1321,0.5447,0.5942,0.4058,Home Win,0.6454,560730,2027-01-02,English Premier League
+Brentford FC,Crystal Palace FC,2.46,0.95,0.6902,0.1947,0.1151,0.5746,0.6619,0.3381,Home Win,0.6902,560723,2027-01-02,English Premier League
+Arsenal FC,Ipswich Town FC,3.0,0.5,0.86,0.1104,0.0295,0.3819,0.6788,0.3212,Home Win,0.86,560725,2027-01-02,English Premier League
+Sunderland AFC,Hull City AFC,0.99,1.14,0.2936,0.3388,0.3676,0.4502,0.3597,0.6403,Away Win,0.3676,560726,2027-01-02,English Premier League
+Liverpool FC,Coventry City FC,2.99,0.83,0.7959,0.1394,0.0647,0.5445,0.7329,0.2671,Home Win,0.7959,560727,2027-01-02,English Premier League
+Nottingham Forest FC,Fulham FC,1.38,0.89,0.4637,0.3154,0.2209,0.4618,0.3968,0.6032,Home Win,0.4637,560729,2027-01-02,English Premier League
+AFC Bournemouth,Aston Villa FC,1.63,1.51,0.3915,0.2709,0.3376,0.6429,0.6066,0.3934,Home Win,0.3915,560722,2027-01-02,English Premier League
+Chelsea FC,Newcastle United FC,1.96,1.54,0.4618,0.2474,0.2909,0.6902,0.6798,0.3202,Home Win,0.4618,560728,2027-01-03,English Premier League
+Manchester City FC,Tottenham Hotspur FC,1.75,0.8,0.5822,0.2675,0.1502,0.472,0.4682,0.5318,Home Win,0.5822,560731,2027-01-03,English Premier League
+Arsenal FC,Brentford FC,1.62,0.88,0.5279,0.2859,0.1862,0.4899,0.4573,0.5427,Home Win,0.5279,560732,2027-01-05,English Premier League
+Brighton & Hove Albion FC,AFC Bournemouth,1.7,0.81,0.5681,0.2743,0.1576,0.4703,0.4575,0.5425,Home Win,0.5681,560735,2027-01-05,English Premier League
+Nottingham Forest FC,Hull City AFC,1.19,1.12,0.3553,0.3249,0.3198,0.4913,0.4082,0.5918,Home Win,0.3553,560736,2027-01-05,English Premier League
+Everton FC,Aston Villa FC,1.28,1.61,0.2863,0.2813,0.4323,0.5967,0.5523,0.4477,Away Win,0.4323,560738,2027-01-05,English Premier League
+Sunderland AFC,Liverpool FC,0.95,1.52,0.2168,0.2979,0.4854,0.4994,0.449,0.551,Away Win,0.4854,560739,2027-01-05,English Premier League
 Rayo Vallecano de Madrid,Club Atlético de Madrid,1.08,1.85,0.2088,0.2478,0.5434,0.5684,0.5624,0.4376,Away Win,0.5434,564807,2027-01-02,Spanish La Liga
 Levante UD,Valencia CF,1.36,1.23,0.3849,0.289,0.3262,0.5389,0.4793,0.5207,Home Win,0.3849,564800,2027-01-02,Spanish La Liga
 Real Sociedad de Fútbol,CA Osasuna,2.11,1.23,0.5667,0.2257,0.2076,0.6312,0.6488,0.3512,Home Win,0.5667,564799,2027-01-02,Spanish La Liga
