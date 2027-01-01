@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "fixture_id": 560724,
+    "status": "TIMED",
+    "home_team": "Leeds United FC",
+    "away_team": "Everton FC",
+    "home_goals": null,
+    "away_goals": null,
+    "league": "English Premier League"
+  }
+]
