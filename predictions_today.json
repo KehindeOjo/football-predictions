@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "home_team": "Leeds United FC",
+    "away_team": "Everton FC",
+    "expected_goals_home": 1.56,
+    "expected_goals_away": 0.73,
+    "prob_home_win": 0.5516,
+    "prob_draw": 0.2918,
+    "prob_away_win": 0.1566,
+    "prob_btts_yes": 0.4283,
+    "prob_over_2_5": 0.4008,
+    "prob_under_2_5": 0.5992,
+    "top_pick": "Home Win",
+    "top_pick_confidence": 0.5516,
+    "fixture_id": 560724,
+    "date": "2027-01-01",
+    "league": "English Premier League"
+  }
+]
